@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Git Nedir? - Basit Rehber</title>
+
+    <style>
+        /* Tüm sayfanın genel ayarları */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Yazı tipi */
+            background-color: #f4f4f9; /* Sayfanın arka plan rengi (açık gri) */
+            margin: 0;
+            padding: 0;
+            line-height: 1.6; /* Satır aralarını biraz açar, okumayı kolaylaştırır */
+        }
+
+        /* İçeriği ortalayan ana kutu */
+        .kapsayici {
+            width: 80%;       /* Sayfanın %80'ini kaplasın */
+            max-width: 800px; /* Ama 800 pikselden de geniş olmasın */
+            margin: 30px auto;/* Üstten 30px boşluk, sağ-sol otomatik (ortala) */
+            background-color: white;
+            padding: 40px;
+            border-radius: 10px; /* Köşeleri yuvarlat */
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1); /* Hafif bir gölge ekle */
+        }
+
+        /* Başlıkların tasarımı */
+        h1 {
+            color: #2c3e50; /* Koyu lacivert */
+            text-align: center;
+            border-bottom: 2px solid #e74c3c; /* Altına kırmızı çizgi */
+            padding-bottom: 10px;
+        }
+
+        h2 {
+            color: #e67e22; /* Turuncu */
+            margin-top: 30px;
+        }
+
+        /* Paragraflar */
+        p {
+            color: #555; /* Koyu gri yazı */
+        }
+
+        /* Kod örnekleri için özel kutucuk */
+        .kod-kutusu {
+            background-color: #2d2d2d; /* Koyu arka plan */
+            color: #00ff00; /* Yeşil yazı (Hacker gibi :D) */
+            padding: 15px;
+            border-radius: 5px;
+            font-family: 'Courier New', Courier, monospace; /* Daktilo yazı tipi */
+            margin-bottom: 10px;
+        }
+
+        /* Alt bilgi (Footer) */
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            font-size: 14px;
+            color: #aaa;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="kapsayici">
+        
+        <header>
+            <h1>Git ve GitHub Rehberi</h1>
+            <p style="text-align: center;">Versiyon kontrolü artık kabusunuz olmasın.</p>
+        </header>
+
+        <hr> <section>
+            <h2>Git Nedir?</h2>
+            <p>Git, projendeki değişiklikleri adım adım kaydeden bir zaman makinesidir. Hata yaptığında geri dönebilir, "acaba dün ne yazmıştım?" derdinden kurtulursun.</p>
+        </section>
+
+        <section>
+            <h2>Sık Kullanılan Komutlar</h2>
+            <p>Projeye başlarken en çok şu komutları kullanacaksın:</p>
+
+            <div class="kod-kutusu">
+                git init <br>
+                git add . <br>
+                git commit -m "İlk kayıt"
+            </div>
+            
+            <p>Bu komutlar sırasıyla; Git'i başlatır, dosyaları sahneye ekler ve fotoğrafını çeker (kaydeder).</p>
+        </section>
+
+        <section>
+            <h2>Neden Öğrenmelisin?</h2>
+            <ul> <li>Kodlarını yedeklemek için.</li>
+                <li>Takım arkadaşlarınla aynı dosyada çalışmak için.</li>
+                <li>İş başvurularında portföyünü göstermek için.</li>
+            </ul>
+        </section>
+
+        <footer>
+            <p>Bu site HTML ve CSS öğrenmek amacıyla Burak için hazırlanmıştır. &copy; 2026</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
